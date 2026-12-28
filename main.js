@@ -175,6 +175,14 @@ document.addEventListener('keydown',e=>{
     if(e.target.matches('[data-series]'))$(`[data-series="${series}"]`).focus();
   }
 });
-changeSeries('cove');
+// Shared presentation links open the same controls as the on-page viewer.
+const query = new URLSearchParams(location.search);
+const requested = query.get('collection');
+const initialSeries = ['fold','original','ember'].includes(requested) ? 'fold' : 'cove';
+changeSeries(initialSeries,requested==='original'?'original':'new');
+if (query.has('studio')) {
+  if (requested==='tide'||requested==='ember') window.openStudio(requested,0,false);
+  else window.openStudio(series,catalog[series].lead,query.get('studio')==='suite');
+}
 const prefetch=new Image();
-prefetch.src=media('fold-dining');
+prefetch.src=media(other()+'-dining');
