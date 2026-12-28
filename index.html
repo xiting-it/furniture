@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>ArtFurniture Test — 环湾与折翼 · 户外家具</title>
+<meta name="description" content="环湾与折翼，从两把编织餐椅到两组露台家具。切换配色，旋转三维模型，观察不同光线下的编织与木纹。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="compare.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="vendor/three.min.js"></script>
+<script defer src="models.js"></script>
+<script defer src="viewer.js"></script>
+<script defer src="studio.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="next" viewBox="0 0 32 22"><path d="M1 11h29m-9-9 9 9-9 9"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 1 10 5.5v11L12 23 2 17.5v-11Z M2 6.5l10 5.6 10-5.6M12 12v11 M7 4l10 5.5"/></symbol>
+<symbol id="diag" viewBox="0 0 20 20"><path d="M3 17 17 3M4 3h13v13"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m3 3 18 18M21 3 3 21"/></symbol>
+</svg>
+<header class="bar">
+<a class="brand" href="#top">ArtFurniture <i>Test</i></a>
+<nav id="nav" aria-label="主导航">
+<a href="#compare">三色对照</a><a href="#dining">餐椅</a><a href="#living">休闲套组</a><a href="#edition">实验系列</a><a href="#journal">设计手记</a>
+</nav>
+<button class="studio-link" data-studio="hero"><svg class="icon"><use href="#cube"/></svg>3D 展厅</button>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="导航菜单"><b></b><b></b></button>
+</header>
+<main>
+<section id="collection" aria-label="户外家具系列">
+<div class="hero">
+<button class="image hero-photo" data-view aria-label="放大餐椅实景"><img id="scene" src="media/cove-dining.webp" fetchpriority="high" width="1672" height="941" alt="环湾松针绿餐椅与林间湖岸的浅木餐桌"><span class="magnify"><svg class="icon"><use href="#plus"/></svg></span></button>
+<div class="hero-copy">
+<p class="eyebrow"><span id="number">01</span><span class="rule"></span>Outdoor collection</p>
+<h1 id="title">Cove</h1>
+<p id="hero-cn">环湾系列　/　松针绿</p>
+<button class="line-link" data-studio="hero">在 3D 中查看<svg class="icon"><use href="#diag"/></svg></button>
+</div>
+</div>
+<div class="switcher">
+<div class="series-switch" role="group" aria-label="切换家具系列">
+<button data-series="cove" aria-pressed="true"><small>01</small> 环湾 <em>Cove</em></button>
+<button data-series="fold" aria-pressed="false"><small>02</small> 折翼 <em>Fold</em></button>
+</div>
+<div class="arrows"><button data-swap aria-label="上一系列"><svg class="icon back"><use href="#next"/></svg></button><button data-swap aria-label="下一系列"><svg class="icon"><use href="#next"/></svg></button></div>
+</div>
+</section>
+<section id="compare" class="chapter inset" aria-label="两款餐椅的三色对照">
+  <article>
+    <button class="image" data-view><img src="media/original-trio.webp" width="1536" height="1024" loading="lazy" alt="蜜竹原型三色，蜜色弧框配越橘红、苔藓绿与峡湾蓝人字编织"></button>
+    <h2>A / 保留原型 · 蜜竹</h2>
+    <p>沿用蜜色仿竹弧框，座背的人字纹与绑带一起换色。</p>
+    <ul aria-label="蜜竹配色">
+      <li style="--tone:#895752">越橘红</li>
+      <li style="--tone:#6e7054">苔藓绿</li>
+      <li style="--tone:#506b79">峡湾蓝</li>
+    </ul>
+    <button data-choice="original">选择蜜竹配色<svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+  </article>
+  <article>
+    <button class="image" data-view><img src="media/cove-trio.webp" width="3120" height="1254" loading="lazy" alt="环湾弧背餐椅三色，沙丘米、松针绿与岩湾蓝并排展示"></button>
+    <h2>B / 重绘弧背 · 环湾</h2>
+    <p>把方格绳背改成放射状扇面，在腰间织入一道横带。</p>
+    <ul aria-label="环湾配色">
+      <li style="--tone:#c8b9a4">沙丘米</li>
+      <li style="--tone:#414a39">松针绿</li>
+      <li style="--tone:#334852">岩湾蓝</li>
+    </ul>
+    <button data-choice="cove">选择环湾配色<svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+  </article>
+</section>
+<section id="dining" class="inset chapter">
+<div class="product-grid">
+<div class="plate">
+<button class="image" data-view><img id="product" width="1254" height="1254" alt=""><span class="magnify"><svg class="icon"><use href="#plus"/></svg></span></button>
+<div class="view-tabs" role="group" aria-label="餐椅视图">
+<button data-mode="new" aria-pressed="true">定稿</button>
+<button data-mode="old" aria-pressed="false">原型线稿</button>
+<button data-mode="original" hidden aria-pressed="false">保型款</button>
+<button id="spread" aria-pressed="false">三色并排</button>
+</div>
+</div>
+<div class="product-copy">
+<div class="eyebrow">Dining chair <span class="rule"></span> <button class="swap-text" data-swap></button></div>
+<h2 id="chair-name"></h2><p id="chair-note" class="intro"></p>
+<div id="finishes">
+<div class="tones" role="group" aria-label="选择配色"><button data-tone="0"></button><button data-tone="1"></button><button data-tone="2"></button></div>
+<p class="tone-note" id="tone-note" aria-live="polite"></p>
+<ul id="materials"></ul>
+<p class="hint">色值为屏幕参考，以日光和背阴处的实样为准。</p>
+</div>
+<div id="compare-text" hidden><p></p><button class="line-link" data-mode="new">查看改款 <svg class="icon"><use href="#next"/></svg></button></div>
+<button id="chairStudio" class="line-link" data-studio="chair"><svg class="icon"><use href="#cube"/></svg>旋转餐椅 · 切换光线</button>
+</div>
+</div>
+<div class="detail-grid">
+<div class="detail-text"><p class="eyebrow">Material study</p><h3 id="detail-title"></h3><p id="detail-note" class="intro"></p></div>
+<button class="image" data-view><img id="detail" loading="lazy" width="1536" height="1024" alt=""><span class="magnify"><svg class="icon"><use href="#plus"/></svg></span></button>
+</div>
+</section>
+<section id="living" class="chapter">
+<div class="heading"><div><p class="eyebrow">Outdoor living</p><h2 id="suite-name"></h2></div><button data-swap class="swap-text"></button></div>
+<button class="image terrace" data-view><img id="terrace" loading="lazy" width="1672" height="941" alt=""><span class="magnify"><svg class="icon"><use href="#plus"/></svg></span></button>
+<div class="suite-grid inset">
+<button class="image" data-view><img id="suite" loading="lazy" width="1536" height="1024" alt=""><span class="magnify"><svg class="icon"><use href="#plus"/></svg></span></button>
+<div><p class="eyebrow" id="suite-tone"></p><h3>三人位、两把单椅与低几</h3><p id="suite-note" class="intro"></p><button class="line-link" data-studio="suite"><svg class="icon"><use href="#cube"/></svg>在 3D 中布置四件套</button></div>
+</div>
+</section>
+<section id="edition" class="chapter">
+<div class="heading"><div><p class="eyebrow">Experimental edition</p><h2>另一种轮廓</h2></div><p class="hint">自由概念设计　/　结构待验证</p></div>
+<div class="duo" id="editions"></div>
+</section>
+<section id="journal" class="chapter inset">
+<div class="heading"><div><p class="eyebrow">Design journal</p><h2>设计手记</h2></div></div>
+<div class="process">
+<figure><img src="media/origin-a.svg" alt="仿竹色原椅的交叉撑与人字编织线稿" loading="lazy"><figcaption><span>01</span>拆解原型</figcaption><p>一把取人字纹，一把取绳格与木扶手。按原图重绘两张线稿。</p></figure>
+<figure><img src="media/fold-berry.webp" alt="浅折翼与闭合侧框" loading="lazy"><figcaption><span>02</span>重画背线</figcaption><p>人字中线落在浅 V 的折点。方格背则沿着肩膀弯出一道弧。</p></figure>
+<figure><img src="media/cove-trio.webp" alt="同款三套材料配色" loading="lazy"><figcaption><span>03</span>分区选色</figcaption><p>在同一机位比较三色，分开看框架、编绳与坐垫的明暗。</p></figure>
+<figure><img src="media/fold-suite.webp" alt="折翼休闲座组" loading="lazy"><figcaption><span>04</span>延展与复审</figcaption><p>座面加深、坐高降低。按模拟评审意见重画绳带与背纹，再渲染两组露台。</p></figure>
+</div>
+<div class="notes"><details>
+  <summary>五件作品，五处设计取舍</summary>
+  <div>
+    <p><a href="https://www.unopiu.com/en/collections/quadra.html" target="_blank" rel="noopener noreferrer">Unopiù · Quadra</a>　柚木架配可拆绳板。折翼拟将编背独立打样，让三色共用侧框。</p>
+    <p><a href="https://en.talentispa.com/prodotti/timber-dining-armchair/" target="_blank" rel="noopener noreferrer">Talenti · Timber</a>　同色铝架与网布衬出木扶手。环湾也把暖木留给手掌。</p>
+    <p><a href="https://tribu.com/en/products/dining-chairs/elio-armchair/02518-10" target="_blank" rel="noopener noreferrer">Tribù · Elio</a>　渐变编绳勾出弧面。环湾用扇绳的疏密表现弧度。</p>
+    <p><a href="https://www.gloster.com/en/products/p/saranac-dining-chair-with-arms" target="_blank" rel="noopener noreferrer">Gloster · Saranac</a>　深绳、浅垫与柚木彼此衬托。环湾把这层明暗延续到三人位。</p>
+    <p><a href="https://www.flexform.it/en/products/outdoor/all-products/dining-chairs-chairs/ortigia-outdoor" target="_blank" rel="noopener noreferrer">Flexform · Ortigia Outdoor</a>　编背配软座。折翼沙发让素垫占大面，纹样沿背线展开。</p>
+    <p><small>Unopiù 产品页访问受限，依据英文及英国官网页面的公开索引交叉核对。</small></p>
+  </div>
+</details>
+<details>
+  <summary>从初稿到定稿 · 独立评审</summary>
+  <div>
+    <p>本轮为内部模拟，三种角色分别看稿，尚未邀请真实买家试坐。</p>
+    <p><strong>花园餐厅买手</strong>　六席围桌时，椅背与座沿的两排人字纹容易抢眼。折翼收低翼尖，把深 V 改浅，坐面换成同色密编。</p>
+    <p><strong>林地住宅业主</strong>　环湾初稿绳束偏疏。定稿在腰间加一条同色横编，保留下方透光缝。木扶手缩短、降低，露出金属托梁。</p>
+    <p><strong>精品酒店设计师</strong>　休闲椅要能让人往后靠。两组都降低座高、加深座面。折翼沙发只在背顶露出一道人字纹，环湾放缓三段扇背的起伏。</p>
+  </div>
+</details>
+<details>
+  <summary>首样尺寸与待验证事项</summary>
+  <div>
+    <p>建议尺寸以毫米计，座高按未受压的座面计算。尚未打样或完成性能测试。</p>
+    <p><strong>折翼</strong>　座高 455、座深 435。先试弯铝侧框，核对回弹、接点与落地平整度，再做浅橡木纹。用六把同色椅围桌看背纹。</p>
+    <p><strong>环湾</strong>　含垫座高 460、座深 445、扶手高 640。桌下净高 670 时理论余量为 30，需用实桌试推，另测绳束湿后位移和腰部压感。</p>
+    <p><strong>休闲套装</strong>　含垫座高 405、座深 570、茶几高 330。验证三人位中撑、偏载、排水与面套拆洗。两系列均需在日光及阴影下签色，另测强度与耐候性。</p>
+  </div>
+</details>
+
+</div>
+</section>
+</main>
+<footer><a class="brand" href="#top">ArtFurniture <i>Test</i></a><p>户外家具设计提案　·　概念渲染与三维示意</p><a href="#top" class="to-top">返回顶部 ↑</a></footer>
+<dialog id="zoom" aria-label="放大查看图片"><div class="zoom-bar"><span id="caption"></span><button id="scale" aria-label="切换放大倍率">＋</button><button id="dismiss" aria-label="关闭大图" autofocus><svg class="icon"><use href="#cross"/></svg></button></div><div id="zoom-frame" tabindex="0"><img id="large" alt=""></div></dialog>
+</body>
+</html>

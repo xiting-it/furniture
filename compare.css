@@ -1,0 +1,68 @@
+#compare {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(32px,5vw,112px);
+  background:white;
+  color:var(--ink);
+  text-align:center;
+}
+#compare article {min-width:0}
+/* Contain the full compositions and match the apparent heights of the chairs. */
+#compare .image {
+  display:block;
+  width:100%;
+  aspect-ratio:9/5;
+  padding:0;
+  background:white;
+  cursor:zoom-in;
+}
+#compare .image img {display:block;width:100%;height:100%;object-fit:contain}
+#compare h2 {
+  margin:clamp(10px,1.25vw,24px) 0 0;
+  font:400 clamp(21px,2.1vw,36px)/1.4 var(--serif);
+  letter-spacing:.035em;
+}
+#compare p {
+  margin:12px auto 0;
+  max-width:29em;
+  color:var(--muted);
+  font-size:clamp(14px,1vw,16px);
+  line-height:1.85;
+  text-wrap:balance;
+}
+#compare ul {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px clamp(15px,2vw,34px);
+  margin:22px 0 12px;
+  padding:0;
+  list-style:none;
+}
+#compare li {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:13px;
+  white-space:nowrap;
+}
+#compare li::before {content:"";width:13px;height:13px;border-radius:50%;background:var(--tone)}
+#compare [data-choice] {
+  display:inline-flex;
+  align-items:center;
+  gap:16px;
+  min-height:44px;
+  padding:0;
+  font-size:14px;
+  letter-spacing:.08em;
+  color:inherit;
+  border-bottom:1px solid currentColor;
+  cursor:pointer;
+}
+#compare [data-choice] .icon {width:23px;height:16px}
+#compare [data-choice]:hover {color:var(--muted)}
+@media (max-width:760px) {
+  #compare {grid-template-columns:minmax(0,1fr);gap:44px}
+  #compare article + article {border-top:1px solid var(--line);padding-top:32px}
+  #compare ul {margin:16px 0 8px}
+}

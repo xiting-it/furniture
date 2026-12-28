@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <style>
+      .frame{fill:#fcfaf3;stroke:#384b43;stroke-width:4.5}
+      .wood{fill:#f2e7d4;stroke:#43554b;stroke-width:4}
+      .line{fill:none;stroke:#667369;stroke-width:2.3}
+      .grain{fill:none;stroke:#827b68;stroke-width:2.2}
+      .inset{fill:none;stroke:#fbf8ed;stroke-width:5}
+      .cord{fill:none;stroke:#475a50;stroke-width:10}
+    </style>
+    <radialGradient id="shadow">
+      <stop stop-color="#36473e" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#36473e" stop-opacity="0"/>
+    </radialGradient>
+    <path id="bow" d="M221 607 C247 458 225 334 180 185 C161 122 200 103 270 112 Q422 120 545 109 C631 100 656 133 671 190 Q728 385 696 575"/>
+    <path id="lumbar" d="M206 622 Q467 580 710 578"/>
+    <clipPath id="panel"><path d="M221 607 C247 458 225 334 180 185 C161 122 200 103 270 112 Q422 120 545 109 C631 100 656 133 671 190 Q728 385 696 575 Q467 580 221 607Z"/></clipPath>
+    <g id="warps">
+      <path d="M206 103 Q300 345 263 620 M253 97 Q330 350 296 621 M296 93 Q366 331 330 615 M337 95 Q392 338 367 608 M374 94 Q429 310 399 603 M413 96 Q462 319 431 602 M455 93 Q494 326 466 601 M492 96 Q526 341 500 600 M527 91 Q559 314 536 599 M564 90 Q596 327 570 598 M601 87 Q639 332 604 595 M635 97 Q676 322 638 593 M663 107 Q707 319 671 590"/>
+    </g>
+    <g id="wefts">
+      <path d="M165 143 Q410 159 679 128 M161 177 Q404 197 704 158 M169 212 Q420 228 706 191 M177 244 Q424 262 722 222 M181 280 Q423 298 728 257 M192 314 Q424 330 729 289 M194 349 Q459 362 726 322 M203 384 Q397 393 730 356 M211 416 Q444 425 737 390 M219 450 Q449 458 738 424 M215 487 Q463 478 737 458 M211 522 Q459 502 732 491 M210 556 Q432 533 726 523 M200 591 Q433 561 717 554"/>
+    </g>
+    <path id="apron" d="M212 724 Q366 747 526 781 Q781 762 1040 723"/>
+    <path id="pad" d="M192 681 Q198 643 244 635 Q402 616 631 599 Q682 593 734 599 Q894 624 1030 625 Q1059 626 1072 651 Q1065 674 1014 682 Q792 711 557 734 Q519 739 478 733 L222 683 Q199 681 192 691Z"/>
+    <clipPath id="pad-clip"><use xlink:href="#pad"/></clipPath>
+    <path id="stripe" d="M233 606 Q374 645 564 664 Q595 671 600 742"/>
+  </defs>
+  <g transform="translate(76 30) scale(.351)" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="url(#shadow)">
+      <ellipse cx="638" cy="1303" rx="609" ry="148" transform="rotate(4 638 1303)"/>
+      <ellipse cx="139" cy="1265" rx="98" ry="20"/>
+      <ellipse cx="689" cy="1176" rx="89" ry="18"/>
+      <ellipse cx="1138" cy="1315" rx="97" ry="22"/>
+      <ellipse cx="464" cy="1444" rx="105" ry="22"/>
+    </g>
+    <path class="frame" fill-rule="evenodd" d="M724 379 L1132 403 Q1145 710 1161 1311 Q1143 1325 1119 1314 L1101 760 Q1100 746 1088 746 L738 782 L709 1171 Q686 1185 670 1171 L724 414Z M761 407 Q761 393 780 394 L1074 415 Q1089 416 1090 431 L1100 674 Q1102 690 1086 691 L746 707Z"/>
+    <path class="line" d="M670 1162 Q689 1172 709 1162 M1119 1302 Q1139 1312 1160 1302 M753 407 L682 1153 M1101 430 L1131 1293"/>
+    <path class="wood" d="M695 373 Q780 356 1117 388 Q1135 389 1131 411 Q1117 416 1074 411 C905 397 758 379 695 399Z"/>
+    <path class="grain" d="M714 379 C787 362 924 388 1119 395 M748 383 Q833 381 989 396 Q1070 405 1122 405"/>
+    <path class="frame" d="M166 419 L210 424 L161 1259 Q143 1275 117 1262Z"/>
+    <path class="line" d="M179 442 L129 1242 M119 1250 Q140 1262 160 1250"/>
+
+    <g clip-path="url(#panel)">
+      <use xlink:href="#wefts" class="cord"/>
+      <use xlink:href="#wefts" class="inset"/>
+      <use xlink:href="#warps" class="cord"/>
+      <use xlink:href="#warps" class="inset"/>
+      <g fill="none" stroke-linecap="butt" stroke-dasharray="17 51">
+        <use xlink:href="#wefts" stroke="#475a50" stroke-width="10"/>
+        <use xlink:href="#wefts" stroke="#fbf8ed" stroke-width="5"/>
+      </g>
+    </g>
+    <g fill="none">
+      <use xlink:href="#bow" stroke="#384b43" stroke-width="52"/>
+      <use xlink:href="#bow" stroke="#f9f6eb" stroke-width="44"/>
+      <use xlink:href="#bow" stroke="#667369" stroke-width="43" stroke-dasharray="2.6 8" stroke-linecap="butt"/>
+      <use xlink:href="#lumbar" stroke="#384b43" stroke-width="52"/>
+      <use xlink:href="#lumbar" stroke="#f9f6eb" stroke-width="44"/>
+      <use xlink:href="#lumbar" stroke="#667369" stroke-width="43" stroke-dasharray="2.6 8" stroke-linecap="butt"/>
+    </g>
+    <path class="line" d="M216 593 Q244 407 178 197 Q144 88 270 103 Q425 110 554 99 Q654 85 678 193 Q733 373 704 552 M207 615 Q470 572 710 570"/>
+
+    <path class="frame" d="M188 692 Q174 759 211 758 L536 812 L1050 745 L1066 682 L634 619Z"/>
+    <g fill="none">
+      <use xlink:href="#apron" stroke="#394d43" stroke-width="81"/>
+      <use xlink:href="#apron" stroke="#f5f1e5" stroke-width="73"/>
+      <use xlink:href="#apron" stroke="#69756a" stroke-width="72" stroke-dasharray="2.6 8.5" stroke-linecap="butt"/>
+    </g>
+    <path class="line" d="M225 751 Q366 778 528 808 Q787 791 1050 748 M528 747 Q535 776 528 812 M210 691 Q181 715 202 758"/>
+    <use xlink:href="#pad" class="frame"/>
+    <g clip-path="url(#pad-clip)" fill="none" stroke="#e4dfd1" stroke-width="76">
+      <use xlink:href="#stripe" transform="translate(-20 4)"/>
+      <use xlink:href="#stripe" transform="translate(117 -11)"/>
+      <use xlink:href="#stripe" transform="translate(253 -24)"/>
+      <use xlink:href="#stripe" transform="translate(392 -40)"/>
+    </g>
+    <use xlink:href="#pad" fill="none" stroke="#384b43" stroke-width="4"/>
+    <path class="line" d="M204 668 Q220 656 246 665 L482 710 Q510 718 553 712 Q774 690 1008 661 Q1048 655 1057 643 M215 651 Q240 639 268 644 L488 687 Q521 691 559 688 Q821 661 1020 634"/>
+    <path class="frame" d="M150 414 Q293 430 446 438 Q450 442 451 461 L459 743 Q459 757 476 755 L519 751 Q529 783 521 809 L473 813 Q461 814 462 831 L487 1441 Q464 1456 439 1443 Q412 917 402 474 Q402 460 392 460 L146 430Z"/>
+    <path class="line" d="M414 473 Q430 956 453 1425 M440 1432 Q463 1443 486 1431 M461 744 Q459 775 462 830"/>
+    <path class="wood" d="M144 422 Q141 400 153 399 Q172 394 209 399 C288 413 380 420 436 428 Q455 429 448 453 Q440 459 401 453 Q280 442 144 422Z"/>
+    <path class="grain" d="M152 406 Q276 423 438 436 M181 415 Q269 422 319 430 C335 433 352 440 439 444 M159 414 L259 428"/>
+  </g>
+</svg>

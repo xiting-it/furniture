@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <style>
+      .outline{fill:#fcfaf3;stroke:#384b43;stroke-width:4}
+      .detail{fill:none;stroke:#667369;stroke-width:2}
+      .tube{fill:none;stroke:#384b43;stroke-width:39}
+      .bamboo{fill:none;stroke:#f8f3e6;stroke-width:31}
+      .band{fill:#768078;stroke:#3f5048;stroke-width:3}
+      .rib{fill:none;stroke:#f7f4ea;stroke-width:2.4}
+      .mat{fill:none;stroke:#53635b;stroke-width:15;stroke-linejoin:miter}
+    </style>
+    <radialGradient id="shade">
+      <stop stop-color="#35443d" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#35443d" stop-opacity="0"/>
+    </radialGradient>
+    <path id="rim" d="M375 733 C322 598 284 484 248 356 C224 270 190 219 166 167 C138 88 289 59 420 59 C575 59 658 68 724 148 C834 279 867 409 882 574"/>
+    <path id="hind" d="M196 1082 L287 701 C307 613 276 421 229 398 Q212 379 253 367 M622 1011 L648 781 Q651 688 736 581 Q827 495 800 377"/>
+    <path id="front" d="M451 713 L467 1264 M930 656 Q936 1011 955 1175"/>
+    <path id="arch" d="M258 814 Q310 680 356 709 Q407 746 440 939 M481 945 C586 682 778 617 916 875 M592 686 Q635 748 638 775 M796 648 Q875 753 924 874"/>
+    <path id="cross" d="M249 860 Q535 895 930 907 M455 982 Q589 879 646 798"/>
+    <path id="back" d="M164 149 C181 45 567 15 692 120 Q798 218 809 397 C688 302 417 300 249 368 Q207 232 164 149Z"/>
+    <clipPath id="clip-back"><use xlink:href="#back"/></clipPath>
+    <path id="chevron" d="M-227 358 Q-108 140 0 0 Q175 112 430 324"/>
+    <path id="seat" d="M311 605 Q456 546 693 559 Q809 566 964 609 L968 671 Q747 703 452 740 Q367 709 307 650Z"/>
+    <clipPath id="clip-seat"><use xlink:href="#seat"/></clipPath>
+    <clipPath id="front-lip"><path d="M441 675 Q652 641 969 609 L970 675 L446 746Z"/></clipPath>
+    <g id="seat-v">
+      <path d="M-257 134 L0 0"/>
+      <path d="M0 0 L430 35" stroke-width="4.2"/>
+    </g>
+    <pattern id="reed" width="9" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)">
+      <path d="M0 0V4 M4.5 4V8" stroke="#fcfaf3" stroke-width="2.5" opacity=".68"/>
+    </pattern>
+    <path id="wrap" class="band" d="M-21 -22 Q0 -16 21 -22 L21 22 Q0 28 -21 22Z"/>
+    <g id="tie">
+      <use xlink:href="#wrap"/>
+      <path class="rib" d="M-19 -14 Q0 -8 19 -14 M-19 -6 Q0 0 19 -6 M-19 2 Q0 8 19 2 M-19 10 Q0 16 19 10 M-19 18 Q0 24 19 18"/>
+    </g>
+  </defs>
+  <g transform="translate(84 43) scale(.386)" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse fill="url(#shade)" cx="576" cy="1148" rx="477" ry="132" transform="rotate(6 576 1148)"/>
+    <g fill="url(#shade)">
+      <ellipse cx="197" cy="1093" rx="79" ry="16"/>
+      <ellipse cx="626" cy="1021" rx="72" ry="15"/>
+      <ellipse cx="466" cy="1278" rx="84" ry="20"/>
+      <ellipse cx="953" cy="1187" rx="82" ry="18"/>
+    </g>
+    <g fill="#394b42">
+      <path d="M185 1068 L216 1076 L211 1096 Q195 1101 179 1089Z M609 995 L640 997 L639 1021 Q622 1032 606 1020Z"/>
+      <path d="M447 1252 H485 V1276 Q468 1290 448 1277Z M937 1162 L972 1159 L975 1186 Q958 1197 939 1191Z"/>
+    </g>
+    <use xlink:href="#hind" class="tube"/>
+    <use xlink:href="#hind" class="bamboo"/>
+    <path class="detail" d="M207 1073 L294 707 Q318 566 274 456 M630 1004 L657 778 Q664 689 744 589"/>
+    <use xlink:href="#cross" fill="none" stroke="#384b43" stroke-width="27"/>
+    <use xlink:href="#cross" fill="none" stroke="#f1ead9" stroke-width="20"/>
+    <path class="band" d="M523 900 Q533 860 581 871 L607 907 L578 906 L563 890 L548 903Z"/>
+    <path class="rib" d="M533 898 Q540 873 577 875 L598 904 M540 899 Q550 877 574 880 L588 903"/>
+    <use xlink:href="#arch" fill="none" stroke="#384b43" stroke-width="24"/>
+    <use xlink:href="#arch" fill="none" stroke="#f6f0e2" stroke-width="17"/>
+    <use xlink:href="#tie" transform="translate(643 779) rotate(10) scale(1.12 1.54)"/>
+    <use xlink:href="#tie" transform="translate(258 834) rotate(14) scale(.98 1.88)"/>
+    <use xlink:href="#tie" transform="translate(294 865) rotate(94) scale(.63 1.56)"/>
+    <use xlink:href="#tie" transform="translate(282 804) rotate(28) scale(.65 1.08)"/>
+    <use xlink:href="#tie" transform="translate(293 663) rotate(1) scale(.89 .85)"/>
+    <use xlink:href="#tie" transform="translate(276 473) rotate(-11) scale(.96 1.85)"/>
+    <use xlink:href="#tie" transform="translate(805 419) rotate(4) scale(1 1.95)"/>
+    <use xlink:href="#front" class="tube"/>
+    <use xlink:href="#front" class="bamboo"/>
+    <path class="detail" d="M461 750 L477 1262 M940 692 Q946 1012 965 1170"/>
+    <use xlink:href="#tie" transform="translate(452 746) rotate(4) scale(1 1.15)"/>
+    <use xlink:href="#tie" transform="translate(932 688) rotate(-8) scale(1 .93)"/>
+    <use xlink:href="#tie" transform="translate(889 905) rotate(92) scale(.65 1.6)"/>
+    <use xlink:href="#tie" transform="translate(935 898) rotate(-4) scale(1.04 1.56)"/>
+    <path class="band" d="M426 922 Q455 943 486 917 L501 929 L481 985 L477 1010 Q460 1018 436 1010Z"/>
+    <path class="rib" d="M431 935 Q460 948 493 928 M432 944 Q459 957 492 937 M433 953 Q461 966 489 947 M434 962 Q460 976 485 958 M435 972 Q460 984 482 968 M437 981 Q460 993 478 979 M439 990 Q460 1002 476 991 M440 1000 Q460 1011 475 1001"/>
+
+    <use xlink:href="#back" class="outline"/>
+    <g clip-path="url(#clip-back)">
+      <g class="mat">
+        <use xlink:href="#chevron" x="345" y="-135"/>
+        <use xlink:href="#chevron" x="354" y="-91"/>
+        <use xlink:href="#chevron" x="363" y="-47"/>
+        <use xlink:href="#chevron" x="372" y="-3"/>
+        <use xlink:href="#chevron" x="381" y="41"/>
+        <use xlink:href="#chevron" x="390" y="85"/>
+        <use xlink:href="#chevron" x="399" y="129"/>
+        <use xlink:href="#chevron" x="408" y="173"/>
+        <use xlink:href="#chevron" x="417" y="217"/>
+        <use xlink:href="#chevron" x="426" y="261"/>
+        <use xlink:href="#chevron" x="435" y="305"/>
+      </g>
+      <use xlink:href="#back" fill="url(#reed)"/>
+    </g>
+    <path fill="none" stroke="#485950" stroke-width="10" d="M266 361 Q224 212 184 158 C162 62 519 44 640 114 Q803 210 856 598"/>
+    <use xlink:href="#seat" class="outline"/>
+    <g clip-path="url(#clip-seat)">
+      <g fill="none" stroke="#5b6a61" stroke-width="11">
+        <use xlink:href="#seat-v" x="363" y="535"/>
+        <use xlink:href="#seat-v" x="401" y="547"/>
+        <use xlink:href="#seat-v" x="439" y="559"/>
+        <use xlink:href="#seat-v" x="477" y="571"/>
+        <use xlink:href="#seat-v" x="515" y="583"/>
+        <use xlink:href="#seat-v" x="553" y="595"/>
+        <use xlink:href="#seat-v" x="591" y="607"/>
+        <use xlink:href="#seat-v" x="629" y="619"/>
+        <use xlink:href="#seat-v" x="667" y="631"/>
+        <use xlink:href="#seat-v" x="705" y="643"/>
+      </g>
+      <g clip-path="url(#front-lip)">
+        <path d="M430 575 H980 V750 H430Z" fill="#f6f2e6"/>
+        <path class="mat" d="M400 740 L474 642 M436 740 L510 642 M472 736 L546 638 M508 731 L582 633 M544 726 L618 628 M580 721 L654 623 M616 716 L690 618 M652 711 L717 634 L790 700 M688 707 L720 670 L755 703 M739 629 L828 700 M773 619 L858 690 M808 612 L892 681 M843 607 L926 676 M878 602 L960 669 M913 597 L991 661"/>
+      </g>
+      <use xlink:href="#seat" fill="url(#reed)"/>
+    </g>
+    <path class="detail" d="M314 609 Q368 655 441 675 Q680 639 964 610 M441 675 L450 738"/>
+    <use xlink:href="#rim" class="tube"/>
+    <use xlink:href="#rim" class="bamboo"/>
+    <path class="detail" d="M382 721 C323 559 284 449 255 353 C230 268 196 212 175 164 C142 97 288 67 412 67 C567 67 656 80 717 152 C819 279 861 421 875 579"/>
+    <use xlink:href="#tie" transform="translate(361 685) rotate(-21) scale(1.07 .89)"/>
+    <path fill="#46534d" d="M355 737 L391 722 L394 736 Q380 751 361 751Z"/>
+  </g>
+</svg>
